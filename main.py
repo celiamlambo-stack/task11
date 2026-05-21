@@ -1,6 +1,14 @@
-def main():
-    print("Hello from task11!")
+import pandas as pd
+import numpy as np
 
+# Create simple dataset
+data = pd.DataFrame({
+    "A": np.random.rand(5),
+    "B": np.random.rand(5)
+})
 
-if __name__ == "__main__":
-    main()
+print("Dataset:")
+print(data)
+
+print("\nSummary:")
+print(data.describe())
